@@ -1,0 +1,12 @@
+/* yalnız tarayıcı sürümü (iPhone ve Android) */
+@font-face{font-family:"Noto Serif";font-weight:500;src:url(font/noto-serif-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Noto Serif";font-weight:500;src:url(font/noto-serif-latin-ext-500-normal.woff2) format("woff2");unicode-range:U+0100-02FF,U+1E00-1EFF,U+20A0-20CF}
+@font-face{font-family:"Noto Serif";font-weight:700;src:url(font/noto-serif-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Noto Serif";font-weight:700;src:url(font/noto-serif-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02FF,U+1E00-1EFF,U+20A0-20CF}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;touch-action:manipulation;overscroll-behavior:none}
+body{-webkit-touch-callout:none;overscroll-behavior:none}
+#app{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+@supports(height:100dvh){#app{height:100dvh}}
+.kur{flex:none;margin:8px 16px 0;padding:12px 6px 12px 16px;border-radius:14px;background:var(--ana);color:var(--anayazi);display:flex;align-items:center;gap:10px;font-size:15px;line-height:1.4}.kur span{flex:1}.kur button{min-height:44px;min-width:44px;padding:0 12px;text-align:center;font-weight:700}
+input{-webkit-user-select:text;user-select:text}
+.kilit{position:fixed;top:0;right:0;bottom:0;left:0;z-index:60;background:#dfe7e3;color:#1d2a2b;overflow-y:auto;display:flex;padding:24px}.kilit>div{margin:auto;width:100%;max-width:360px}.kilit img{border-radius:20px;display:block}.kilit h1{font:700 27px/1.2 "Noto Serif",serif;margin:16px 0 18px}.kilit label{font-weight:600}.kilit input{display:block;width:100%;font:inherit;font-size:19px;padding:13px 14px;margin-top:6px;border:1.5px solid #566665;border-radius:12px;background:#fff;color:#1d2a2b}.kilit .yanl{color:#a3283a;font-weight:600;margin:8px 0 0;min-height:1.4em}.kilit .dg{margin-top:6px;background:#1c5a5a;color:#fff}.kilit .kck{font-size:15px;color:#566665}.kilit .ipu{background:#ffe58a;color:#3a2c00;border-radius:12px;padding:12px 14px;margin:0 0 18px;font-size:15px}
