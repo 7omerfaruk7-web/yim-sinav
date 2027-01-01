@@ -1,6 +1,6 @@
 'use strict';
 /* Şifreli sürüm: d/*.json yerine şifreli d/*.bin okunur. Anahtar şifreden üretilir, telefonda saklanır. */
-(()=>{const K={"t": "jogFw5Kjqk1F07EnwEpY9Q==", "n": 600000, "d": "Ibo+73iQhPaimlNLA8THzs19NviHHYeoFei5kmb4mw=="},asil=window.fetch.bind(window),b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+(()=>{const K={"t": "wUzqf6jtcNLH0d9DR/Bz7A==", "n": 600000, "d": "pqF1rwkcGpEgC/+zcGcQ/7XkjXe7jDX11Hj/A9zhLA=="},asil=window.fetch.bind(window),b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 const AL={'ç':'c','ğ':'g','ı':'i','ö':'o','ş':'s','ü':'u','â':'a','î':'i','û':'u'},sade=s=>s.toLocaleLowerCase('tr').replace(/[çğıöşüâîû]/g,c=>AL[c]).replace(/[^a-z0-9]/g,'');
 const ham=h=>crypto.subtle.importKey('raw',h,'AES-GCM',false,['decrypt']),coz=(k,b)=>crypto.subtle.decrypt({name:'AES-GCM',iv:b.subarray(0,12)},k,b.subarray(12));
 const dene=async h=>{const k=await ham(h);await coz(k,b64(K.d));return k};
